@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# TypeScript/Node
+node_modules/
+dist/
+*.js
+*.d.ts
+*.js.map
+.npm
+.eslintcache
+coverage/
+
+# BAML Generated
+**/baml_client/
+.baml/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Test outputs
+test-results/
+playwright-report/
+
+# Context Foundry
+.context-foundry/
+
+# Misc
+*.bak
+*.swp
+*~

@@ -1,0 +1,21 @@
+Sample Document for Testing
+
+This is a sample text document used for testing the BAML-Anthropic Skills integration.
+
+Key Information:
+- Revenue: $5,000,000
+- Profit: $1,000,000
+- Growth Rate: 25%
+- Key Stakeholders: John Doe (CEO), Jane Smith (CFO), Bob Johnson (CTO)
+
+Quarter: Q4 2024
+Date: December 31, 2024
+
+Summary:
+The company performed well in Q4 2024, with strong revenue growth and improved profit margins.
+Key initiatives included product launches and market expansion.
+
+Recommendations:
+1. Continue investment in R&D
+2. Expand to new markets
+3. Focus on customer retention
